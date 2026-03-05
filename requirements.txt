@@ -1,11 +1,11 @@
-# pip==24.0 is needed
-tqdm
-gdown
 requests
+numpy
 torch
 torch_xla
 torchcrepe
 librosa
+soundfile
 scipy
-fairseq==0.12.2
+fairseq
 faiss-cpu
+nicegui
