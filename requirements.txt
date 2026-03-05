@@ -1,0 +1,11 @@
+# pip==24.0 is needed
+tqdm
+gdown
+requests
+torch
+torch_xla
+torchcrepe
+librosa
+scipy
+fairseq==0.12.2
+faiss-cpu
